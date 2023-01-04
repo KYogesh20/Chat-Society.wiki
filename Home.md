@@ -2,7 +2,7 @@
 
 -> chat society is a web application platform which allows you to create your own chatrooms and invite your friends in your chatrooms to chat with them.
 
-## Features 😎 
+# Features 😎 
 
 - Improved Performance ⚡ 
 - Organize chatrooms in Houses 🏠 
