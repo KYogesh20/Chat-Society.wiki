@@ -42,7 +42,7 @@ NOTE: THIS WEB APPLICATION WILL NOT WORK PROPERLY ON MOBILE SO PLEASE USE DESKTO
 
 -----
 
-# Made by:
+# Developers
 
 - [Shivam Danawale](https://github.com/shivam1317)
 - [Yogesh Khandekar](https://github.com/KYogesh20)
