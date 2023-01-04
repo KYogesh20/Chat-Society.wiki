@@ -38,7 +38,8 @@ NOTE: THIS WEB APPLICATION WILL NOT WORK PROPERLY ON MOBILE SO PLEASE USE DESKTO
 
 # Flow chart of application 📈 
 
-![FlowChart (1)](https://user-images.githubusercontent.com/70281451/210523238-4041658f-7f35-420d-ac29-8bf1a4826075.png)
+![FlowChart (1)](https://user-images.githubusercontent.com/70281451/210534500-4cd5a884-e2b4-492b-8891-e44619c296f4.png)
+
 
 -----
 
